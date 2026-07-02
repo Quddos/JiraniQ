@@ -1,0 +1,57 @@
+# JiraniQ package manifest.
+name: jiraniq
+description: Offline-first intelligent communication for nearby users.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+  flutter: '>=3.44.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Application composition and navigation.
+  flutter_riverpod: ^3.3.2
+  go_router: ^17.3.0
+
+  # Offline persistence and device storage.
+  sqflite_sqlcipher: ^3.4.0
+  path: ^1.9.1
+  path_provider: ^2.1.6
+
+  # Nearby communication and runtime permissions.
+  flutter_blue_plus: ^2.3.10
+  # Vosk currently constrains this transitive API to the 11.x line.
+  permission_handler: ^11.3.1
+
+  # Offline speech, audio, and translation runtimes.
+  record: ^7.1.1
+  vosk_flutter: ^0.3.48
+  onnxruntime: ^1.4.1
+
+  # Identity exchange and motion assets.
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.2.0
+  rive: ^0.14.9
+
+  # Localization primitives.
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  # Model and animation assets will be registered only after their licenses,
+  # checksums, sizes, and supported platforms are approved.
